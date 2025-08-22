@@ -1,0 +1,2 @@
+docker build -t btp-dev .
+docker run --rm -it btp-dev bash
