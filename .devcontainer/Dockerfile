@@ -25,3 +25,6 @@ RUN npm install -g @sap/cds-dk @ui5/cli yo generator-easy-ui5
 # Install SAP CAP SDK globally
 USER node
 WORKDIR /home/node
+
+# Copy .bash_aliases file
+COPY .bash_aliases /home/node/.bash_aliases
