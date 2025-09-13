@@ -7,26 +7,29 @@ A pre-configured development container for SAP Business Technology Platform (BTP
 This devcontainer provides a complete development environment for SAP BTP applications, including:
 
 - **SAP CAP Development Kit** - For building cloud-native applications
-- **UI5 Tooling** - For developing SAP Fiori/UI5 applications  
+- **UI5 Tooling** - For developing SAP Fiori/UI5 applications
 - **Cloud Foundry CLI** - For deploying to SAP BTP
 - **Essential Development Tools** - Git, SQLite, Vim, fzf, bat, and more
 
 ## What's Included
 
 ### Core Technologies
+
 - Node.js (version 22) with npm
 - SAP CAP Development Kit (`@sap/cds-dk`)
 - UI5 CLI (`@ui5/cli`)
 - Yeoman and Easy UI5 Generator for scaffolding
 
 ### Development Tools
-- Cloud Foundry CLI (`cf8-cli`)
+
+- Cloud Foundry CLI
 - SQLite3 for local database development
 - Git for version control
 - Vim text editor
 - fzf (fuzzy finder) and bat (syntax highlighting)
 
 ### VS Code Extensions
+
 - SAP CDS Language Support
 - ESLint for code quality
 - REST Client for API testing
@@ -38,6 +41,7 @@ This devcontainer provides a complete development environment for SAP BTP applic
 ## Quick Start
 
 ### Prerequisites
+
 - [Visual Studio Code](https://code.visualstudio.com/)
 - [Dev Containers extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers)
 - [Docker Desktop](https://www.docker.com/products/docker-desktop)
@@ -45,11 +49,13 @@ This devcontainer provides a complete development environment for SAP BTP applic
 ### Usage
 
 1. **Copy the devcontainer configuration**:
+
    ```bash
    cp -r .devcontainer /path/to/your/project/
    ```
 
 2. **Open in VS Code**:
+
    - Open your project folder in VS Code
    - When prompted, click "Reopen in Container"
    - Or use Command Palette: `Dev Containers: Reopen in Container`
@@ -97,6 +103,7 @@ cf push
 ## Base Image
 
 Built on Microsoft's official devcontainer for JavaScript/Node.js:
+
 - Base: `mcr.microsoft.com/devcontainers/javascript-node:dev-22`
 - Documentation: https://mcr.microsoft.com/en-us/artifact/mar/devcontainers/javascript-node
 
